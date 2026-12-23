@@ -1,5 +1,8 @@
 # Responsive Admin Dashboard
 
+> [!NOTE]
+> This is a finished tutorial project, archived and no longer maintained. You're free to use the code.
+
 > Responsive admin dashboard UI that adapts across mobile, tablet, and desktop — built with pure Flutter.
 
 ![Screenshot](https://user-images.githubusercontent.com/29016489/179161483-c12d7c70-4ad4-48c0-95ec-4d6c0657b43a.JPG)
